@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+<img src="images/test.png" alt="Website Logo" width="500" height="500" style="border-radius: 50%;">
     <h1>Joey's Feedback Form</h1>
 
     <form>
@@ -16,19 +16,19 @@
         <fieldset>
             <legend>Personal Information</legend>
 
-            <label for="fullname">Full Name:</label>
+            <label for="fullname">Full Name <span class="required">*</span></label>
             <input type="text" id="fullname" name="fullname"
                 placeholder="Enter your full name"
                 minlength="3"
                 maxlength="50"
                 required>
 
-            <label for="email">Email Address:</label>
+            <label for="email">Email Address <span class="required">*</span></label>
             <input type="email" id="email" name="email"
                 placeholder="example@email.com"
                 required>
 
-            <label for="password">Password:</label>
+            <label for="password">Password <span class="required">*</span></label>
             <input type="password" id="password" name="password"
                 placeholder="Enter your password"
                 minlength="8"
@@ -39,7 +39,7 @@
         <fieldset>
             <legend>Feedback Details</legend>
 
-            <label for="category">Feedback Category:</label>
+            <label for="category">Feedback Category <span class="required">*</span></label>
 
             <select id="category" required>
                 <option selected>General Feedback</option>
